@@ -6,8 +6,15 @@
     <description>Recent content in Qijiong Liu on Qijiong Liu | Scholar Page</description>
     <generator>Hugo</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 15 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://liu.qijiong.work/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Research internships</title>
+      <link>https://liu.qijiong.work/openings/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://liu.qijiong.work/openings/</guid>
+      <description>We welcome undergraduate, master’s, and PhD students from universities in mainland China and abroad. Remote collaboration is welcome, and we offer competitive compensation.</description>
+    </item>
     <item>
       <title>After RecBench, I Care More About Whether Models Can Actually Recommend</title>
       <link>https://liu.qijiong.work/writing/after-recbench-i-care-more-about-whether-models-can-actually-recommend/</link>

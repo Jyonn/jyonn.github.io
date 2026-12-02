@@ -6,8 +6,15 @@
     <description>Recent content in 刘奇煚 on 刘奇煚 | 学术主页</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 15 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://liu.qijiong.work/zh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>科研实习招聘</title>
+      <link>https://liu.qijiong.work/zh/openings/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://liu.qijiong.work/zh/openings/</guid>
+      <description>欢迎海内外高校在读本科生、硕士生和博士生申请。我们支持远程科研合作，并提供有竞争力的实习报酬。</description>
+    </item>
     <item>
       <title>Legommenders</title>
       <link>https://liu.qijiong.work/zh/projects/legommenders/</link>
