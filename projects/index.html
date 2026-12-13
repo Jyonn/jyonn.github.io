@@ -2,6 +2,10 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
+<meta name="theme-color" content="#191714">
+<link rel="icon" href="/images/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-serif-4/room-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans/room-sans.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects · Qijiong Liu | Scholar Page</title>
 <meta name="description" content="Recommendation research, open-source libraries, and independent apps I have built or helped develop.">
@@ -14,15 +18,15 @@
     <link rel="alternate" hreflang="zh-CN" href="https://liu.qijiong.work/zh/projects/">
 
 
-<link rel="stylesheet" href="/scss/main.min.4d34ccc41233e3606a2953da880e6fd6af88de17873ee56b76ed59dca5cfe3e6.css" integrity="sha256-TTTMxBIz42BqKVPaiA5v1q&#43;I3heHPuVrdu1Z3KXP4&#43;Y=">
+<link rel="stylesheet" href="/scss/main.min.4fcda5f58101b08f54db43f84bb00d77fbaba5fbc0aa35228afed6e26691d52d.css" integrity="sha256-T82l9YEBsI9U20P4S7ANd/urpfvAqjUiiv7W4maR1S0=">
 
 
 
-    <link rel="stylesheet" href="/scss/pages/projects.min.ea45eb1b7cf12e9a3913dc8de020b6572ca821973da7ceef7dfb3ea9b3cc0980.css" integrity="sha256-6kXrG3zxLpo5E9yN4CC2VyyoIZc9p87vffs&#43;qbPMCYA=">
+    <link rel="stylesheet" href="/scss/pages/projects.min.d190e4dce756ca991046e8da6f2cb22d94e7d013da9bfed3d7601c416531064b.css" integrity="sha256-0ZDk3OdWypkQRujabyyyLZTn0BPam/7T12AcQWUxBks=">
 
 
 </head>
-<body class="theme-shell section-projects">
+<body id="top" class="theme-shell section-projects">
     <div class="site-noise" aria-hidden="true"></div>
 
 
@@ -31,28 +35,30 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-header__inner">
         <a class="brand-lockup" href="/">
-            <span class="brand-lockup__media">
-                <img class="brand-lockup__avatar" src="/images/avatar.jpeg" alt="" width="56" height="56">
-            </span>
-            <span class="brand-lockup__text">
-                <strong>Qijiong Liu</strong>
-                <span class="brand-lockup__stamp">Jyonn</span>
-            </span>
+            <img src="/images/mark.svg" alt="" width="36" height="36">
+            <span>Qijiong Liu</span>
         </a>
 
         <div class="header-panel" data-nav-panel>
             <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
 
+
                     <a class="site-nav__link" href="/#research">Research</a>
+
 
                     <a class="site-nav__link" href="/#papers">Papers</a>
 
-                    <a class="site-nav__link is-active" href="/projects/">Projects</a>
+
+                    <a class="site-nav__link is-active" href="/projects/" aria-current="page">Projects</a>
+
 
                     <a class="site-nav__link" href="/#experience">Experience</a>
 
+
                     <a class="site-nav__link" href="/resume/">Resume</a>
-                    <a class="site-nav__link" href="/openings/">Openings</a>
+
+
+                    <a class="site-nav__link site-nav__openings" href="/openings/">Openings</a>
 
 
 
@@ -63,7 +69,12 @@
         </div>
         <div class="header-tools">
 
-                <a class="language-switch" href="/zh/projects/" hreflang="zh-CN" aria-label="Language: 中文"><span lang="zh-CN">中文</span></a>
+                <a class="language-switch" href="/zh/projects/" hreflang="zh-CN" aria-label="Language: 中文"><svg class="icon icon--globe" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+
+</svg>
+<span lang="zh-CN">中文</span></a>
 
             <button class="nav-toggle" type="button" aria-label="Navigation menu" aria-expanded="false" aria-controls="primary-nav">
                 <span></span>
@@ -305,8 +316,7 @@
         </div>
         <div class="project-catalog__fields">
             <label>
-                <span>Topic</span>
-                <select data-project-tag>
+                <select data-project-tag aria-label="Topic">
                     <option value="">All topics</option>
 
                         <option value="backend">Backend</option>
@@ -377,16 +387,21 @@
 
                 </select>
             </label>
-            <label>
-                <span>Search projects</span>
-                <input type="search" data-project-search>
+            <label class="project-catalog__search">
+                <svg class="icon icon--search" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+
+</svg>
+
+                <input type="search" data-project-search aria-label="Search projects" placeholder="Search projects">
             </label>
-            <div class="project-catalog__controls">
-                <button type="button" data-project-reset>Reset filters</button>
-                <p class="project-catalog__count" role="status" aria-live="polite" aria-atomic="true">
-                    Matching projects <strong data-project-count></strong>
-                </p>
-            </div>
+        </div>
+        <div class="project-catalog__controls">
+            <button type="button" data-project-reset>Reset filters</button>
+            <p class="project-catalog__count" role="status" aria-live="polite" aria-atomic="true">
+                Matching projects <strong data-project-count></strong>
+            </p>
         </div>
     </div>
 
@@ -396,6 +411,82 @@
 
             <section class="project-catalog__group project-catalog__group--recommendation" data-project-group="recommendation" aria-labelledby="projects-recommendation">
                 <header class="project-catalog__group-title">
+                    <svg class="engraving" viewBox="-55 -40 110 80" width="110" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".9">
+
+
+            <ellipse rx="36" ry="15" transform="rotate(0)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(10)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(20)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(30)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(40)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(50)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(60)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(70)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(80)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(90)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(100)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(110)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(120)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(130)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(140)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(150)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(160)"/>
+
+
+
+            <ellipse rx="36" ry="15" transform="rotate(170)"/>
+
+
+</svg>
+
                     <h2 id="projects-recommendation">Recommendation projects</h2>
                 </header>
                 <div class="project-catalog__entries">
@@ -426,7 +517,12 @@
 
 
 
-                                            <a href="/projects/legommenders/">Project details <span aria-hidden="true">↗</span></a>
+                                            <a href="/projects/legommenders/">Project details <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -434,7 +530,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/Legommenders">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/Legommenders">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -442,7 +543,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/Legommenders/blob/master/handbook/training-on-xmind-dataset.md">Docs <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/Legommenders/blob/master/handbook/training-on-xmind-dataset.md">Docs <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -450,7 +556,12 @@
 
 
 
-                                            <a href="https://dl.acm.org/doi/10.1145/3701716.3715305">Paper <span aria-hidden="true">↗</span></a>
+                                            <a href="https://dl.acm.org/doi/10.1145/3701716.3715305">Paper <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -479,7 +590,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/RecBench">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/RecBench">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -487,7 +603,12 @@
 
 
 
-                                            <a href="https://www.kaggle.com/datasets/qijiong/recbench/">Datasets <span aria-hidden="true">↗</span></a>
+                                            <a href="https://www.kaggle.com/datasets/qijiong/recbench/">Datasets <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -495,7 +616,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/RecBench-MD">RecBench-MD <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/RecBench-MD">RecBench-MD <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -503,7 +629,12 @@
 
 
 
-                                            <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/129292da836f35bc051ccef07a245ab7-Abstract-Datasets_and_Benchmarks_Track.html">Paper <span aria-hidden="true">↗</span></a>
+                                            <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/129292da836f35bc051ccef07a245ab7-Abstract-Datasets_and_Benchmarks_Track.html">Paper <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -532,7 +663,12 @@
 
 
 
-                                            <a href="https://aclanthology.org/2025.emnlp-main.786/">Paper <span aria-hidden="true">↗</span></a>
+                                            <a href="https://aclanthology.org/2025.emnlp-main.786/">Paper <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -540,7 +676,12 @@
 
 
 
-                                            <a href="https://github.com/reczoo/RecBase">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/reczoo/RecBase">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -554,6 +695,82 @@
 
             <section class="project-catalog__group project-catalog__group--tools" data-project-group="tools" aria-labelledby="projects-tools">
                 <header class="project-catalog__group-title">
+                    <svg class="engraving" viewBox="-55 -40 110 80" width="110" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".9">
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -9) rotate(0)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -8) rotate(4)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -7) rotate(8)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -6) rotate(12)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -5) rotate(16)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -4) rotate(20)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -3) rotate(24)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -2) rotate(28)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 -1) rotate(32)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 0) rotate(36)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 1) rotate(40)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 2) rotate(44)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 3) rotate(48)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 4) rotate(52)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 5) rotate(56)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 6) rotate(60)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 7) rotate(64)"/>
+
+
+
+            <rect x="-25" y="-25" width="50" height="50" transform="translate(0 8) rotate(68)"/>
+
+
+</svg>
+
                     <h2 id="projects-tools">Open-source tools</h2>
                 </header>
                 <div class="project-catalog__entries">
@@ -580,7 +797,12 @@
 
 
 
-                                            <a href="https://unitok.qijiong.work/">Docs <span aria-hidden="true">↗</span></a>
+                                            <a href="https://unitok.qijiong.work/">Docs <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -588,7 +810,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/unitok/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/unitok/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -617,7 +844,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/autoencoders/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/autoencoders/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -625,7 +857,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/autoencoders">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/autoencoders">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -654,7 +891,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/gpuops/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/gpuops/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -662,7 +904,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/gpuops">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/gpuops">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -691,7 +938,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/smartdict/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/smartdict/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -699,7 +951,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/smartdict">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/smartdict">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -728,7 +985,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/refconfig/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/refconfig/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -736,7 +998,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/RefConfig">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/RefConfig">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -765,7 +1032,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/nestify/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/nestify/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -773,7 +1045,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/nestify">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/nestify">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -802,7 +1079,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/oba/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/oba/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -810,7 +1092,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/Oba">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/Oba">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -839,7 +1126,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/diq/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/diq/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -847,7 +1139,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/Diq">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/Diq">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -876,7 +1173,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/smartdjango/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/smartdjango/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -884,7 +1186,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/SmartDjango">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/SmartDjango">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -913,7 +1220,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/notificator/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/notificator/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -921,7 +1233,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/notificator">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/notificator">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -950,7 +1267,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/CertBuddy">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/CertBuddy">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -979,7 +1301,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/pigmento/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/pigmento/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -987,7 +1314,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/Pigmento">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/Pigmento">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1016,7 +1348,12 @@
 
 
 
-                                            <a href="https://grid.6-79.cn/">Demo <span aria-hidden="true">↗</span></a>
+                                            <a href="https://grid.6-79.cn/">Demo <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -1024,7 +1361,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/ImageGrid">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/ImageGrid">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1053,7 +1395,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/lEmoji/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/lEmoji/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -1061,7 +1408,12 @@
 
 
 
-                                            <a href="https://github.com/Jyonn/lemoji">GitHub <span aria-hidden="true">↗</span></a>
+                                            <a href="https://github.com/Jyonn/lemoji">GitHub <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1075,6 +1427,82 @@
 
             <section class="project-catalog__group project-catalog__group--apps" data-project-group="apps" aria-labelledby="projects-apps">
                 <header class="project-catalog__group-title">
+                    <svg class="engraving" viewBox="-55 -40 110 80" width="110" height="80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".9">
+
+
+            <ellipse rx="16" ry="30" transform="translate(-25 0) rotate(-54)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-22 0) rotate(-48)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-19 0) rotate(-42)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-16 0) rotate(-36)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-13 0) rotate(-30)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-10 0) rotate(-24)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-7 0) rotate(-18)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-4 0) rotate(-12)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(-1 0) rotate(-6)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(2 0) rotate(0)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(5 0) rotate(6)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(8 0) rotate(12)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(11 0) rotate(18)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(14 0) rotate(24)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(17 0) rotate(30)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(20 0) rotate(36)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(23 0) rotate(42)"/>
+
+
+
+            <ellipse rx="16" ry="30" transform="translate(26 0) rotate(48)"/>
+
+
+</svg>
+
                     <h2 id="projects-apps">Independent apps</h2>
                 </header>
                 <div class="project-catalog__entries">
@@ -1101,7 +1529,12 @@
 
 
 
-                                            <a href="https://chronelle.jyonn.space/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://chronelle.jyonn.space/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -1113,7 +1546,12 @@
 
 
 
-                                            <a href="/calendar/">Demo <span aria-hidden="true">↗</span></a>
+                                            <a href="/calendar/">Demo <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1142,7 +1580,12 @@
 
 
 
-                                            <a href="https://frienden.jyonn.space/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://frienden.jyonn.space/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1171,7 +1614,12 @@
 
 
 
-                                            <a href="https://stillfolio.jyonn.space/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://stillfolio.jyonn.space/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1200,7 +1648,12 @@
 
 
 
-                                            <a href="https://pocklo.jyonn.space/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pocklo.jyonn.space/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -1208,7 +1661,12 @@
 
 
 
-                                            <a href="https://pocklo.jyonn.space/cli/">CLI guide <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pocklo.jyonn.space/cli/">CLI guide <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1237,7 +1695,12 @@
 
 
 
-                                            <a href="https://monifa.jyonn.space/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://monifa.jyonn.space/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
 
@@ -1245,7 +1708,12 @@
 
 
 
-                                            <a href="https://pypi.org/project/monifa/">PyPI <span aria-hidden="true">↗</span></a>
+                                            <a href="https://pypi.org/project/monifa/">PyPI <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1274,7 +1742,12 @@
 
 
 
-                                            <a href="https://hiphop.6-79.cn/">Website <span aria-hidden="true">↗</span></a>
+                                            <a href="https://hiphop.6-79.cn/">Website <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
 
 
                                 </div>
@@ -1373,9 +1846,10 @@
 </div>
 
 
-<script src="/js/project-catalog.min.ce995c3eff4ff975062476b5698085f80e1f70e062a3de8920b64b377ba4b432.js" integrity="sha256-zplcPv9P&#43;XUGJHa1aYCF&#43;A4fcOBio96JILZLN3uktDI=" defer></script>
+<script src="/js/project-catalog.min.319fa96beb5682fcda3268c18ac1cd5aa07cca68289c09a2437ac059dfabad22.js" integrity="sha256-MZ&#43;pa&#43;tWgvzaMmjBisHNWqB8ymgonAmiQ3rAWd&#43;rrSI=" defer></script>
 
     </main>
+
 
 <footer class="site-footer">
     <div class="site-footer__inner">
@@ -1398,10 +1872,16 @@
                 <a href="mailto:liu@qijiong.work">Email</a>
 
         </div>
+        <a class="round-control" href="#top" aria-label="Back to top"><svg class="icon icon--up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M12 21V3m-7 7 7-7 7 7"/>
+
+</svg>
+</a>
     </div>
 </footer>
 
 
-    <script src="/js/site.min.cc987b05554db08cdc4b271638205b592a3a9a3a026346d60dd85d95f64ae3db.js" integrity="sha256-zJh7BVVNsIzcSycWOCBbWSo6mjoCY0bWDdhdlfZK49s=" defer></script>
+    <script src="/js/site.min.2a105fe10f6a0673771500bb1d8094f212f82a909be43836e4fd0904cfe590e1.js" integrity="sha256-KhBf4Q9qBnN3FQC7HYCU8hL4KpCb5Dg25P0JBM/lkOE=" defer></script>
 </body>
 </html>

@@ -2,6 +2,10 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
+<meta name="theme-color" content="#191714">
+<link rel="icon" href="/images/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-serif-4/room-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans/room-sans.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calendar · Qijiong Liu | Scholar Page</title>
 <meta name="description" content="An avant-garde academic homepage for collaboration, hiring, and research visibility.">
@@ -14,57 +18,64 @@
     <link rel="alternate" hreflang="zh-CN" href="https://liu.qijiong.work/zh/calendar/">
 
 
-<link rel="stylesheet" href="/scss/main.min.4d34ccc41233e3606a2953da880e6fd6af88de17873ee56b76ed59dca5cfe3e6.css" integrity="sha256-TTTMxBIz42BqKVPaiA5v1q&#43;I3heHPuVrdu1Z3KXP4&#43;Y=">
+<link rel="stylesheet" href="/scss/main.min.4fcda5f58101b08f54db43f84bb00d77fbaba5fbc0aa35228afed6e26691d52d.css" integrity="sha256-T82l9YEBsI9U20P4S7ANd/urpfvAqjUiiv7W4maR1S0=">
 
 
-    
-    <link rel="stylesheet" href="/scss/pages/calendar.min.f8a19ed43dca18e36fb3b776682de8d48f87f7dc13b6c6d0edf9e75ecbc34227.css" integrity="sha256-&#43;KGe1D3KGONvs7d2aC3o1I&#43;H99wTtsbQ7fnnXsvDQic=">
+
+    <link rel="stylesheet" href="/scss/pages/calendar.min.83b8e2520e0bc7c5270e9b065cfa75d776fac2f6708b7868b89d6fbc924ef457.css" integrity="sha256-g7jiUg4Lx8UnDpsGXPp113b6wvZwi3houJ1vvJJO9Fc=">
 
 
 </head>
-<body class="theme-shell section-calendar">
+<body id="top" class="theme-shell section-calendar">
     <div class="site-noise" aria-hidden="true"></div>
-    
+
 
 
 <header class="site-header" role="banner">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-header__inner">
         <a class="brand-lockup" href="/">
-            <span class="brand-lockup__media">
-                <img class="brand-lockup__avatar" src="/images/avatar.jpeg" alt="" width="56" height="56">
-            </span>
-            <span class="brand-lockup__text">
-                <strong>Qijiong Liu</strong>
-                <span class="brand-lockup__stamp">Jyonn</span>
-            </span>
+            <img src="/images/mark.svg" alt="" width="36" height="36">
+            <span>Qijiong Liu</span>
         </a>
 
         <div class="header-panel" data-nav-panel>
             <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
-                
+
+
                     <a class="site-nav__link" href="/#research">Research</a>
-                
+
+
                     <a class="site-nav__link" href="/#papers">Papers</a>
-                
+
+
                     <a class="site-nav__link" href="/projects/">Projects</a>
-                
+
+
                     <a class="site-nav__link" href="/#experience">Experience</a>
-                
+
+
                     <a class="site-nav__link" href="/resume/">Resume</a>
-                    <a class="site-nav__link" href="/openings/">Openings</a>
-                
-                
-                    
+
+
+                    <a class="site-nav__link site-nav__openings" href="/openings/">Openings</a>
+
+
+
                         <a class="site-nav__link is-active" href="/calendar/" aria-current="page">Calendar</a>
-                    
-                
+
+
             </nav>
         </div>
         <div class="header-tools">
-            
-                <a class="language-switch" href="/zh/calendar/" hreflang="zh-CN" aria-label="Language: 中文"><span lang="zh-CN">中文</span></a>
-            
+
+                <a class="language-switch" href="/zh/calendar/" hreflang="zh-CN" aria-label="Language: 中文"><svg class="icon icon--globe" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+
+</svg>
+<span lang="zh-CN">中文</span></a>
+
             <button class="nav-toggle" type="button" aria-label="Navigation menu" aria-expanded="false" aria-controls="primary-nav">
                 <span></span>
                 <span></span>
@@ -75,7 +86,7 @@
 </header>
 
     <main class="site-main" id="main-content">
-        
+
 
 <section class="public-calendar" aria-labelledby="public-calendar-title">
     <header class="public-calendar__header">
@@ -84,14 +95,14 @@
             <h1 id="public-calendar-title">Calendar</h1>
         </div>
     </header>
-    
-        
-        
-            
-                
-            
-            
-        
+
+
+
+
+
+
+
+
         <div class="public-calendar__schedule" data-chronelle-share="aad5d622-03fb-4b48-8e8b-cb8c80f9f8e5"
              data-chronelle-key="YzsrB-du542WCsZUisagjcPRN_nppY-eAgphsNrVbGE"
              data-loading="Loading public events…"
@@ -100,17 +111,26 @@
              data-busy="Busy"
              data-untitled="Untitled event"
              data-all-day="All day"
-             data-time="Time"
-             data-range="Week of">
+             data-time="Time">
             <div class="public-calendar__toolbar" hidden>
                 <div>
                     <h2 id="public-calendar-week" data-calendar-week></h2>
                     <p>UTC+08:00</p>
                 </div>
                 <div class="public-calendar__controls">
-                    <button type="button" data-calendar-shift="-7" aria-label="Previous week">←</button>
+                    <button type="button" data-calendar-shift="-7" aria-label="Previous week"><svg class="icon icon--previous" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M21 12H3m7-7-7 7 7 7"/>
+
+</svg>
+</button>
                     <button type="button" data-calendar-today>This week</button>
-                    <button type="button" data-calendar-shift="7" aria-label="Next week">→</button>
+                    <button type="button" data-calendar-shift="7" aria-label="Next week"><svg class="icon icon--next" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M3 12h18m-7-7 7 7-7 7"/>
+
+</svg>
+</button>
                 </div>
             </div>
             <p class="public-calendar__status" role="status" data-calendar-status></p>
@@ -128,13 +148,14 @@
             </dialog>
             <noscript><p>JavaScript is required to load the live calendar.</p></noscript>
         </div>
-        
-        <script src="/js/chronelle-calendar.min.400ccac33e9486c61e84c794ea7cf3850c113a7606e7cbe5af0c0b6e227eb631.js" integrity="sha256-QAzKwz6UhsYehMeU6nzzhQwROnYG58vlrwwLbiJ&#43;tjE=" defer></script>
-    
+
+        <script src="/js/chronelle-calendar.min.43e2991be01024c75c9857b8c7453f303842b1611667be42125e8c6b47905bca.js" integrity="sha256-Q&#43;KZG&#43;AQJMdcmFe4x0U/MDhCsWEWZ75CEl6Ma0eQW8o=" defer></script>
+
 </section>
 
     </main>
-    
+
+
 <footer class="site-footer">
     <div class="site-footer__inner">
         <div class="site-footer__title">
@@ -142,24 +163,30 @@
             <small>Hangzhou Dianzi University</small>
         </div>
         <div class="site-footer__links">
-            
+
                 <a href="https://scholar.google.com/citations?hl=en&amp;user=_Xq5M5AAAAAJ">Google Scholar</a>
-            
+
                 <a href="https://github.com/Jyonn">GitHub</a>
-            
+
                 <a href="https://dblp.org/pid/244/2483.html">DBLP</a>
-            
+
                 <a href="https://orcid.org/0000-0001-6087-383X">ORCID</a>
-            
+
                 <a href="https://www.linkedin.com/in/jyonn/">LinkedIn</a>
-            
+
                 <a href="mailto:liu@qijiong.work">Email</a>
-            
+
         </div>
+        <a class="round-control" href="#top" aria-label="Back to top"><svg class="icon icon--up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M12 21V3m-7 7 7-7 7 7"/>
+
+</svg>
+</a>
     </div>
 </footer>
 
-    
-    <script src="/js/site.min.cc987b05554db08cdc4b271638205b592a3a9a3a026346d60dd85d95f64ae3db.js" integrity="sha256-zJh7BVVNsIzcSycWOCBbWSo6mjoCY0bWDdhdlfZK49s=" defer></script>
+
+    <script src="/js/site.min.2a105fe10f6a0673771500bb1d8094f212f82a909be43836e4fd0904cfe590e1.js" integrity="sha256-KhBf4Q9qBnN3FQC7HYCU8hL4KpCb5Dg25P0JBM/lkOE=" defer></script>
 </body>
 </html>

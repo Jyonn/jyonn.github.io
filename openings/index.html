@@ -2,6 +2,10 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
+<meta name="theme-color" content="#191714">
+<link rel="icon" href="/images/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-serif-4/room-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans/room-sans.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research internships · Qijiong Liu | Scholar Page</title>
 <meta name="description" content="We welcome undergraduate, master’s, and PhD students from universities in mainland China and abroad. Remote collaboration is welcome, and we offer competitive compensation.">
@@ -14,15 +18,15 @@
     <link rel="alternate" hreflang="zh-CN" href="https://liu.qijiong.work/zh/openings/">
 
 
-<link rel="stylesheet" href="/scss/main.min.4d34ccc41233e3606a2953da880e6fd6af88de17873ee56b76ed59dca5cfe3e6.css" integrity="sha256-TTTMxBIz42BqKVPaiA5v1q&#43;I3heHPuVrdu1Z3KXP4&#43;Y=">
+<link rel="stylesheet" href="/scss/main.min.4fcda5f58101b08f54db43f84bb00d77fbaba5fbc0aa35228afed6e26691d52d.css" integrity="sha256-T82l9YEBsI9U20P4S7ANd/urpfvAqjUiiv7W4maR1S0=">
 
 
 
-    <link rel="stylesheet" href="/scss/pages/openings.min.857789b4bf525c26cfc6d22f6058f93359eda7547325e82ff731028c05f351c3.css" integrity="sha256-hXeJtL9SXCbPxtIvYFj5M1ntp1RzJegv9zECjAXzUcM=">
+    <link rel="stylesheet" href="/scss/pages/openings.min.49e8c2416cd5e4771a9ee7ef2cc00b75d3bc97398cb520222a35340cf24cc8fd.css" integrity="sha256-SejCQWzV5HcanufvLMALddO8lzmMtSAiKjU0DPJMyP0=">
 
 
 </head>
-<body class="theme-shell section-openings">
+<body id="top" class="theme-shell section-openings">
     <div class="site-noise" aria-hidden="true"></div>
 
 
@@ -31,29 +35,30 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-header__inner">
         <a class="brand-lockup" href="/">
-            <span class="brand-lockup__media">
-                <img class="brand-lockup__avatar" src="/images/avatar.jpeg" alt="" width="56" height="56">
-            </span>
-            <span class="brand-lockup__text">
-                <strong>Qijiong Liu</strong>
-                <span class="brand-lockup__stamp">Jyonn</span>
-            </span>
+            <img src="/images/mark.svg" alt="" width="36" height="36">
+            <span>Qijiong Liu</span>
         </a>
 
         <div class="header-panel" data-nav-panel>
             <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
 
+
                     <a class="site-nav__link" href="/#research">Research</a>
+
 
                     <a class="site-nav__link" href="/#papers">Papers</a>
 
+
                     <a class="site-nav__link" href="/projects/">Projects</a>
+
 
                     <a class="site-nav__link" href="/#experience">Experience</a>
 
+
                     <a class="site-nav__link" href="/resume/">Resume</a>
 
-                    <a class="site-nav__link is-active" href="/openings/">Openings</a>
+
+                    <a class="site-nav__link is-active site-nav__openings" href="/openings/" aria-current="page">Openings</a>
 
 
 
@@ -64,7 +69,12 @@
         </div>
         <div class="header-tools">
 
-                <a class="language-switch" href="/zh/openings/" hreflang="zh-CN" aria-label="Language: 中文"><span lang="zh-CN">中文</span></a>
+                <a class="language-switch" href="/zh/openings/" hreflang="zh-CN" aria-label="Language: 中文"><svg class="icon icon--globe" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+
+</svg>
+<span lang="zh-CN">中文</span></a>
 
             <button class="nav-toggle" type="button" aria-label="Navigation menu" aria-expanded="false" aria-controls="primary-nav">
                 <span></span>
@@ -80,8 +90,17 @@
 
 <article class="openings">
     <header class="openings__hero">
-        <h1>Research internships</h1>
-        <p>We welcome undergraduate, master’s, and PhD students from universities in mainland China and abroad. Remote collaboration is welcome, and we offer competitive compensation.</p>
+        <div>
+            <h1>Research internships</h1>
+            <p>We welcome undergraduate, master’s, and PhD students from universities in mainland China and abroad. Remote collaboration is welcome, and we offer competitive compensation.</p>
+            <a class="signal-button" href="#application">How to apply <svg class="icon icon--next" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M3 12h18m-7-7 7 7-7 7"/>
+
+</svg>
+</a>
+        </div>
+        <img src="/images/field-3.webp" width="1240" height="1016" alt="">
     </header>
     <div class="openings__body">
         <div class="openings__description prose">
@@ -95,16 +114,22 @@
 <p>Depending on the project, you may reproduce baselines, design and run experiments, analyze results, or contribute to research software. We’ll agree on the scope of work, weekly commitment, and compensation before the internship begins.</p>
 
         </div>
-        <section class="openings__application" aria-labelledby="application-title">
+        <section class="openings__application" id="application" aria-labelledby="application-title">
             <h2 id="application-title">How to apply</h2>
             <p>Email your CV, a short note on the research question you’d like to explore, and your availability. Include your preferred start date, weekly availability, and time zone. Links to papers, code, or projects are welcome.</p>
-            <a class="signal-button" href="mailto:liu@qijiong.work">Apply by email <span aria-hidden="true">↗</span></a>
+            <a class="signal-button" href="mailto:liu@qijiong.work">Apply by email <svg class="icon icon--external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M5 19 19 5M6 5h13v13"/>
+
+</svg>
+</a>
             <p class="openings__email">liu@qijiong.work</p>
         </section>
     </div>
 </article>
 
     </main>
+
 
 <footer class="site-footer">
     <div class="site-footer__inner">
@@ -127,10 +152,16 @@
                 <a href="mailto:liu@qijiong.work">Email</a>
 
         </div>
+        <a class="round-control" href="#top" aria-label="Back to top"><svg class="icon icon--up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M12 21V3m-7 7 7-7 7 7"/>
+
+</svg>
+</a>
     </div>
 </footer>
 
 
-    <script src="/js/site.min.cc987b05554db08cdc4b271638205b592a3a9a3a026346d60dd85d95f64ae3db.js" integrity="sha256-zJh7BVVNsIzcSycWOCBbWSo6mjoCY0bWDdhdlfZK49s=" defer></script>
+    <script src="/js/site.min.2a105fe10f6a0673771500bb1d8094f212f82a909be43836e4fd0904cfe590e1.js" integrity="sha256-KhBf4Q9qBnN3FQC7HYCU8hL4KpCb5Dg25P0JBM/lkOE=" defer></script>
 </body>
 </html>
